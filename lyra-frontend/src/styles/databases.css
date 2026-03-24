@@ -1,0 +1,161 @@
+/* ── DB Empty ────────────────────────────────────────────────────────────── */
+.db-empty {
+  text-align: center;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+.db-empty code {
+  font-family: var(--font-mono);
+  background: var(--bg-elevated);
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: var(--amber-core);
+  font-size: 12px;
+}
+
+/* ── DB Grid ─────────────────────────────────────────────────────────────── */
+.db-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── DB Card ─────────────────────────────────────────────────────────────── */
+.db-card {
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+.db-card:hover { border-color: var(--border-bright); }
+.db-card-active { border-color: var(--amber-dim); }
+
+.db-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+}
+.db-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px; height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-mid);
+  color: var(--amber-core);
+  flex-shrink: 0;
+}
+.db-card-info { flex: 1; min-width: 0; }
+.db-card-name { font-size: 14px; font-weight: 600; color: var(--text-bright); font-family: var(--font-display); }
+.db-card-id { font-size: 11px; color: var(--text-dim); margin-top: 2px; }
+.db-card-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--amber-mid);
+  background: var(--amber-glow);
+  border: 1px solid var(--amber-dim);
+  padding: 2px 8px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.db-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-dim);
+}
+
+.db-card-desc {
+  font-size: 12px;
+  color: var(--text-dim);
+  padding: 0 16px 12px;
+  line-height: 1.5;
+  border-bottom: 1px solid var(--border-dim);
+}
+
+/* ── DB Panel ────────────────────────────────────────────────────────────── */
+.db-panel {
+  padding: 14px 16px;
+  background: var(--bg-base);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.2s var(--ease-out);
+}
+.db-panel-tabs { display: flex; gap: 4px; }
+.db-tab {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  background: none;
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-md);
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.db-tab:hover { color: var(--text-base); border-color: var(--border-mid); }
+.db-tab-active { background: var(--bg-elevated); border-color: var(--amber-dim); color: var(--amber-core); }
+
+.db-panel-body { display: flex; flex-direction: column; gap: 10px; }
+
+.db-msg { font-size: 12px; padding: 8px 12px; border-radius: var(--radius-md); border: 1px solid; }
+.db-msg-ok  { background: rgba(42, 122, 74, 0.15); border-color: var(--green); color: var(--green-bright); }
+.db-msg-err { background: rgba(122, 42, 42, 0.15); border-color: var(--red); color: var(--red-bright); }
+
+/* ── DB Results ──────────────────────────────────────────────────────────── */
+.db-results { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.db-no-results { font-size: 12px; color: var(--text-dim); text-align: center; padding: 20px; }
+.db-result-item {
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  background: var(--bg-surface);
+}
+.db-result-score {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--amber-mid);
+  margin-bottom: 5px;
+}
+.db-result-content { font-size: 12px; color: var(--text-base); line-height: 1.6; }
+
+/* ── Create Form ─────────────────────────────────────────────────────────── */
+.create-db-form {
+  border: 1px solid var(--amber-dim);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+  animation: fadeIn 0.2s var(--ease-out);
+}
+.create-db-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-bright);
+}
+.create-db-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+@media (max-width: 800px) {
+  .create-db-grid { grid-template-columns: 1fr 1fr; }
+}

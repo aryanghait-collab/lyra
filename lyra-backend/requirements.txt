@@ -1,0 +1,32 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# AI Providers
+openai==1.58.1
+anthropic==0.40.0
+google-generativeai==0.8.3
+
+# Database
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+alembic==1.14.0
+greenlet==3.1.1
+
+# Vector DB (ChromaDB — persistent, local, no server needed)
+chromadb==0.6.3
+sentence-transformers==3.3.1
+
+# Web Search
+tavily-python==0.5.0
+httpx==0.28.1
+
+# Streaming & async
+sse-starlette==2.2.1
+anyio==4.7.0
+
+# Tools & utilities
+python-multipart==0.0.20
+tenacity==9.0.0
